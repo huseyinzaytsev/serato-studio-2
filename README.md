@@ -75,3 +75,4 @@ A project saved in Serato Studio 2 cannot be opened by the previous version beca
 Serato and Serato Studio are trademarks of Serato Audio Research Ltd. This page describes release history for Serato Studio 2 on Windows 10 and 11. Product names and file formats referenced belong to their respective owners.
 
 <!-- m:b9f7205afb -->
+
